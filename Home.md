@@ -4,6 +4,8 @@
 
 [List of available terminal commands](https://github.com/raveos-foundation/raveos.github.io/wiki/List-of-available-terminal-commands)
 
+[Autofans](https://github.com/raveos-foundation/raveos.github.io/wiki/Autofans)
+
 _Many thanks for using lolMiner_
 
 ## Русский:
@@ -11,5 +13,7 @@ _Many thanks for using lolMiner_
 [Tuning‐SET RU](https://github.com/raveos-foundation/raveos.github.io/wiki/Tuning%E2%80%90SET-RU)
 
 [Команды терминала RaveOS](https://github.com/raveos-foundation/raveos.github.io/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%B0-RaveOS)
+
+[Автофаны](https://github.com/raveos-foundation/raveos.github.io/wiki/%D0%90%D0%B2%D1%82%D0%BE%D1%84%D0%B0%D0%BD%D1%8B)
 
 _Благодарим за выбор raveOS_
