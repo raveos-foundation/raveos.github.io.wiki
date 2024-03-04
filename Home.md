@@ -6,7 +6,7 @@
 
 [Autofans](https://github.com/raveos-foundation/raveos.github.io/wiki/Autofans)
 
-_Many thanks for using lolMiner_
+_Many thanks for using raveOS_
 
 ## Русский:
 
