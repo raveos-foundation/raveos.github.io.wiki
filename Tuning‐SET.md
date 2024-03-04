@@ -3,7 +3,9 @@
 You need to save the changes on the form and on the Tuning tab after entering the data in SET. Click **Save** button for it. Use the **Save&Apply** button to apply the entered changes and restart mining.
 
 Attention! "**oc -sleep ...** " and "**oc ...** "- these are two different commands. Each command must be entered from a new line.
-#
+# 
+![image](https://github.com/raveos-foundation/raveos.github.io/assets/160477488/6ac17870-3a25-4208-9210-1ea2957bd503)
+
 # **Functionality of the overlock oc**
 You can apply an overclock out via the Execute field. (Set button on the Tuning tab):
 
